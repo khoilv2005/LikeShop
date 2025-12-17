@@ -1,0 +1,2 @@
+'POC_CVE-2024-24028_fetch_to_upload' | Out-File -Encoding ascii poc.txt
+python -m http.server 8000
